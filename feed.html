@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feed</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+<link rel="stylesheet" href="styles/styles.css">
+
+<style>
+main{
+    max-width:900px;
+    margin:auto;
+}
+
+.usuario{
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.avatar{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.post{
+    border:1px solid #ddd;
+    padding:15px;
+    margin-top:20px;
+    border-radius:10px;
+}
+</style>
+</head>
+<body>
+
+<nav class="container-fluid">
+    <ul>
+        <li><strong>SocialWeb</strong></li>
+    </ul>
+
+    <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Buscar</a></li>
+        <li><a href="#">Perfil</a></li>
+        <li><a href="index.html">Sair</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <!-- Novo Post -->
+
+    <article class="post">
+
+        <div class="usuario">
+            <img
+                src=https://wallpaperaccess.com/joey-badass-wallpapers.jpg
+                alt="Edilson"
+                class="avatar">
+
+            <div>
+                <strong>Edilson</strong><br>
+                @edilson
+            </div>
+        </div>
+
+        <textarea
+            rows="5"
+            placeholder="O que está acontecendo?"></textarea>
+
+        <button>
+            Publicar
+        </button>
+
+    </article>
+
+    <!-- Post 1 -->
+
+    <article class="post">
+
+        <div class="usuario">
+            <img
+                src="https://randomuser.me/api/portraits/women/44.jpg"
+                alt="Maria Santos"
+                class="avatar">
+
+            <div>
+                <strong>Maria Santos</strong><br>
+                @mariasantos
+            </div>
+        </div>
+
+        <p>
+            Eliot é um personagem tão complexo e fascinante, cada episódio de Mr Robot me deixa mais intrigada!
+        </p>
+
+        <p>
+            ❤️ 25 &nbsp;&nbsp; 💬 10
+        </p>
+
+    </article>
+
+    <!-- Post 2 -->
+
+    <article class="post">
+
+        <div class="usuario">
+            <img
+                src="https://randomuser.me/api/portraits/men/75.jpg"
+                alt="Carlos Lima"
+                class="avatar">
+
+            <div>
+                <strong>Carlos Lima</strong><br>
+                @carloslima
+            </div>
+        </div>
+
+        <p>
+            Pensar demais é exaustivo, não pensar é perigoso.
+        </p>
+
+        <p>
+            ❤️ 40 &nbsp;&nbsp; 💬 12
+        </p>
+
+    </article>
+
+    <!-- Post 3 -->
+
+    <article class="post">
+
+        <div class="usuario">
+            <img
+                src="https://randomuser.me/api/portraits/women/68.jpg"
+                alt="Ana Costa"
+                class="avatar">
+
+            <div>
+                <strong>Ana Costa</strong><br>
+                @anacosta
+            </div>
+        </div>
+
+        <p>
+           Vida boa é a minha, terminei Mr Robot ontem e já quero maratonar de novo!
+        </p>
+
+        <p>
+            ❤️ 67 &nbsp;&nbsp; 💬 18
+        </p>
+
+    </article>
+
+</main>
+
+</body>
+</html>

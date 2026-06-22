@@ -1,0 +1,71 @@
+/* Configuração geral */
+
+body{
+    min-height:100vh;
+}
+
+.container-login{
+    max-width:500px;
+    margin:50px auto;
+}
+
+.container-cadastro{
+    max-width:700px;
+    margin:30px auto;
+}
+
+.feed-container{
+    max-width:900px;
+    margin:auto;
+}
+
+/* Usuário */
+
+.usuario{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.avatar{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* Novo post */
+
+.novo-post{
+    margin-top:20px;
+}
+
+/* Posts */
+
+.post{
+    border:1px solid #dcdcdc;
+    border-radius:10px;
+    padding:15px;
+    margin-top:20px;
+}
+
+.post p{
+    margin-top:10px;
+}
+
+/* Navegação */
+
+nav{
+    margin-bottom:30px;
+}
+
+/* Links */
+
+.links-login{
+    margin-top:15px;
+}
+
+.links-login a{
+    display:block;
+    margin-bottom:10px;
+}
